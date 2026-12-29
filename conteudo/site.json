@@ -1,0 +1,147 @@
+{
+ "slug": "hedgehog-risk",
+ "nome": "Hedgehog.risk",
+ "num": 48,
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Pins",
+   "nome_pt": "Alfinetes",
+   "ato": 1,
+   "missao": {
+    "pt": "Mapear a casa da Dona Zilá em uma tarde.",
+    "en": "Map Dona Zilá's house in one afternoon."
+   },
+   "sabe": {
+    "pt": "Descrever um risco com **causa, acontecimento e consequência**, e notar o que já protege.",
+    "en": "Describe a risk with **cause, event and consequence**, and notice what already protects."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Tension",
+   "nome_pt": "Tensão",
+   "ato": 1,
+   "missao": {
+    "pt": "Comparar o prejuízo pequeno de todo mês com o raro e enorme.",
+    "en": "Compare the small monthly loss with the rare, huge one."
+   },
+   "sabe": {
+    "pt": "Usar a **perda média** sem esquecer a **pior perda**, e desconfiar da própria sensação.",
+    "en": "Use the **average loss** without forgetting the **worst loss**, and distrust your own gut feeling."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Four Threads",
+   "nome_pt": "Quatro Fios",
+   "ato": 1,
+   "missao": {
+    "pt": "Gastar pouco e proteger o que importa na vila.",
+    "en": "Spend little and protect what matters in the village."
+   },
+   "sabe": {
+    "pt": "Escolher entre **evitar, reduzir, transferir e aceitar**, e dizer o risco que sobra.",
+    "en": "Choose between **avoid, reduce, transfer and accept**, and state the risk that remains."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Cushion",
+   "nome_pt": "Almofada",
+   "ato": 2,
+   "missao": {
+    "pt": "Decidir de quanto precisa quem tem renda que varia.",
+    "en": "Decide how much someone with variable income needs."
+   },
+   "sabe": {
+    "pt": "Calcular uma **reserva** em meses de essencial, com faixa, lugar e plano de reposição.",
+    "en": "Work out a **reserve** in months of essentials, with a range, a place and a refill plan."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Policy",
+   "nome_pt": "Apólice",
+   "ato": 2,
+   "missao": {
+    "pt": "Descobrir por que dois vizinhos com o mesmo dano tiveram respostas diferentes.",
+    "en": "Find out why two neighbours with the same damage got different answers."
+   },
+   "sabe": {
+    "pt": "Achar na apólice **o que cobre, o que exclui, franquia e carência**, e agir diante de uma recusa.",
+    "en": "Find **cover, exclusions, excess and waiting period** in a policy, and act on a refusal."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Hook",
+   "nome_pt": "Anzol",
+   "ato": 2,
+   "missao": {
+    "pt": "Atravessar um dia de mensagens verdadeiras e falsas.",
+    "en": "Get through a day of true and false messages."
+   },
+   "sabe": {
+    "pt": "Reconhecer **pressão e falsa autoridade** e conferir por um **caminho próprio**, sem entregar código.",
+    "en": "Recognise **pressure and false authority** and check through **your own route**, never handing over a code."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "Tower",
+   "nome_pt": "Torre",
+   "ato": 2,
+   "missao": {
+    "pt": "Investigar o clube que sempre pagou em dia.",
+    "en": "Investigate the club that always paid on time."
+   },
+   "sabe": {
+    "pt": "Perguntar **de onde vem o dinheiro** e consultar o órgão oficial antes de entregar o seu.",
+    "en": "Ask **where the money comes from** and check the official body before handing yours over."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "First Hours",
+   "nome_pt": "Primeiras Horas",
+   "ato": 3,
+   "missao": {
+    "pt": "Ajudar um vizinho que acabou de transferir dinheiro.",
+    "en": "Help a neighbour who has just transferred money."
+   },
+   "sabe": {
+    "pt": "Pôr na ordem **interromper, contestar, bloquear, registrar e cuidar**, com prazo e canal oficial.",
+    "en": "Order **stop, dispute, block, report and care**, with deadlines and official channels."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Backup",
+   "nome_pt": "Cópia",
+   "ato": 3,
+   "missao": {
+    "pt": "Reabrir a oficina do Nico depois do alagamento.",
+    "en": "Reopen Nico's workshop after the flood."
+   },
+   "sabe": {
+    "pt": "Montar **cópias testadas** e um plano que funciona **sem depender de uma pessoa só**.",
+    "en": "Build **tested copies** and a plan that works **without relying on one person**."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Net",
+   "nome_pt": "Rede",
+   "ato": 3,
+   "missao": {
+    "pt": "Tecer a rede da vila.",
+    "en": "Weave the village net."
+   },
+   "sabe": {
+    "pt": "Defender um **plano de proteção**: prioridades, custo, risco que sobra e ensaio.",
+    "en": "Defend a **protection plan**: priorities, cost, remaining risk and a rehearsal."
+   }
+  }
+ ]
+}
