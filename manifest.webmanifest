@@ -1,0 +1,16 @@
+{
+  "name": "Hedgehog.risk · Code Fauna",
+  "short_name": "Hedgehog.risk",
+  "description": "Riscos, seguros e golpes, num jogo gratuito com o Hedgehog, um ouriço feito de fios.",
+  "lang": "pt-BR",
+  "start_url": "/hedgehog-risk/",
+  "scope": "/hedgehog-risk/",
+  "display": "standalone",
+  "background_color": "#37241a",
+  "theme_color": "#37241a",
+  "icons": [
+    {"src": "img/icone-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icone-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "img/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
