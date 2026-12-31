@@ -112,3 +112,7 @@ dialog { border: 0; background: var(--papel) url(../img/papel.webp) 0 0 / 512px;
 .cv-nota.fim { text-align: left; }
 .pc-bolas { margin-top: .8rem; } .cv-tel { background: #40291b url(../img/parede.webp) 50% 0 / 700px; }
 @media (max-width: 700px) { .cartao { padding: 2.1rem 2rem; } .papel, .caderno { padding-inline: 1.75rem; } }
+
+/* janela de entrar: ícone do tamanho do texto */
+.marca-prov { width: 22px; height: 22px; flex: none; }
+.provedores .btn { display: flex; align-items: center; justify-content: center; gap: .7rem; width: 100%; }
