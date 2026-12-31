@@ -37,7 +37,7 @@ HTML, CSS e JavaScript puros, sem etapa de build. O conteúdo é escrito em Pyth
 | `ferramentas/arte/` | a arte de fio e alfinete, desenhada por código |
 | `js/jogo/contas.js` | os modelos das bancadas, em funções puras |
 | `js/jogo/parametros.js` | prazos, leis, canais, fontes e data de conferência |
-| `supabase/esquema.sql` | tabela do progresso para quem usa a conta opcional |
+| `supabase/esquema.sql` | tabela do progresso para quem usa a conta |
 
 ## Testes
 
