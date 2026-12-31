@@ -124,3 +124,10 @@ dialog { border: 0; background: var(--papel) url(../img/papel.webp) 0 0 / 512px;
 .sem-movimento .oi { display: none; }
 .foco.acena .no-palco { animation: acena 1.2s ease-in-out 2; transform-origin: 50% 100%; }
 @keyframes acena { 0%, 100% { rotate: none; } 30% { rotate: -5deg; } 70% { rotate: 4deg; } }
+
+/* o Hedgehog vai de um mundo para o outro no mapa; clicar no bicho faz ele falar */
+.ourico { cursor: pointer; }
+.peca { position: relative; } .peca:has(> .marco-anda) { z-index: 3; }
+.marco-anda { position: absolute; z-index: 3; right: -6%; top: 40%; width: 38%; pointer-events: none; } .marco-anda img { display: block; width: 100%; height: auto; filter: drop-shadow(0 3px 3px #0006); }
+@media (max-width: 720px) { .marco-anda { right: auto; left: 28%; top: auto; bottom: 0; width: 30%; } }
+@media (max-width: 720px) { .peca:nth-child(even) .marco-anda { left: auto; right: 26%; } }
