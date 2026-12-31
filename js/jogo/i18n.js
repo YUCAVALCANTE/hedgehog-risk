@@ -48,7 +48,7 @@ const T = {
     erroCarregar: 'O jogo não terminou de baixar. Pode ter sido a internet.', semArmazenamento: 'Este navegador não deixa guardar o progresso. Dá para jogar, mas ele some ao fechar.',
     regras: 'Regras e fontes', ourico: 'O ouriço de verdade', glossario: 'Glossário', bolso: 'Plano de bolso', bolsoTx: 'Preencha e imprima o seu',
     podePular: 'Você pode pausar quando quiser, ou pular esta missão e voltar outro dia.', pularTema: 'Pular por enquanto',
-    nivelNome1: 'Primeiro alfinete', nivelNome2: 'Olho no apoio', nivelNome3: 'Mão firme', nivelNome4: 'Leitor de apólice', nivelNome5: 'Faro para golpe', nivelNome6: 'Dono do freio', nivelNome7: 'Rede da vila',
+    nivelNome1: 'Primeiro alfinete', nivelNome2: 'Olho no apoio', nivelNome3: 'Mão firme', nivelNome4: 'Leitor de apólice', nivelNome5: 'Faro para golpe', nivelNome6: 'Dono do freio', nivelNome7: 'Rede da vila', nivelNome8: 'Nó que não solta', nivelNome9: 'Guardião da vila', nivelNome10: 'Lenda do alfinete dourado',
   },
   en: {
     tentarDeNovo: 'Try again',
@@ -79,7 +79,7 @@ const T = {
     erroCarregar: 'The game didn\'t finish downloading. It may have been the connection.', semArmazenamento: 'This browser won\'t let us save progress. You can play, but it is lost when you close it.',
     regras: 'Rules and sources', ourico: 'The real hedgehog', glossario: 'Glossary', bolso: 'Pocket plan', bolsoTx: 'Fill in and print yours',
     podePular: 'You can pause whenever you like, or skip this mission and come back another day.', pularTema: 'Skip for now',
-    nivelNome1: 'First pin', nivelNome2: 'Eye on the anchor', nivelNome3: 'Steady hand', nivelNome4: 'Policy reader', nivelNome5: 'Nose for scams', nivelNome6: 'Master of the brake', nivelNome7: 'Village net',
+    nivelNome1: 'First pin', nivelNome2: 'Eye on the anchor', nivelNome3: 'Steady hand', nivelNome4: 'Policy reader', nivelNome5: 'Nose for scams', nivelNome6: 'Master of the brake', nivelNome7: 'Village net', nivelNome8: 'Knot that holds', nivelNome9: 'Village guardian', nivelNome10: 'Legend of the golden pin',
   },
 };
 
