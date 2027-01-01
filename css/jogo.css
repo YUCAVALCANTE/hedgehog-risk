@@ -131,3 +131,11 @@ dialog { border: 0; background: var(--papel) url(../img/papel.webp) 0 0 / 512px;
 .marco-anda { position: absolute; z-index: 3; right: -6%; top: 40%; width: 38%; pointer-events: none; } .marco-anda img { display: block; width: 100%; height: auto; filter: drop-shadow(0 3px 3px #0006); }
 @media (max-width: 720px) { .marco-anda { right: auto; left: 28%; top: auto; bottom: 0; width: 30%; } }
 @media (max-width: 720px) { .peca:nth-child(even) .marco-anda { left: auto; right: 26%; } }
+
+/* conquista nova: o quadro de fios é esticado de um lado e do outro até ficar firme; uma vez só */
+.novas li > :first-child { animation: fios-estica 0.9s ease-out 0.35s both; }
+.novas li:nth-child(2) > :first-child { animation-delay: 0.8s; }
+.novas li:nth-child(3) > :first-child { animation-delay: 1.25s; }
+@keyframes fios-estica { 0% { opacity: 0; transform: scale(.1, 1); } 35% { opacity: 1; transform: scale(1.12, .9); } 55% { transform: scale(.94, 1.08); } 75% { transform: scale(1.04, .97); } 100% { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .novas li > :first-child { animation: none; } }
+.sem-movimento .novas li > :first-child { animation: none; }
