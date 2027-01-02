@@ -1,5 +1,6 @@
 // Hedgehog.risk: abertura do jogo, rotas e telas (a cena da vila, o quadro com uma figura por mundo, caixa de linhas, selos).
 // Rotas: #/  #/mundo/N  #/missao/ID  #/revisao  #/diagnostico[/N]  #/projeto  #/diario  #/conquistas  #/certificado  #/bolso  #/ourico  #/regras  #/glossario
+import { aindaFechada } from './cuidados.js';
 import { t, tx, L, getLang, setLang, idiomaInicial, nomeMundo } from './i18n.js';
 import { h, rico, fala, anunciar, limpar, rodape, mundo as figura, bicho, cliqueSeparado } from './ui.js';
 import * as E from './estado.js';
@@ -136,7 +137,7 @@ function prateleira() {
 // ---------- um mundo: a figura na madeira e as três missões num fio ----------
 function telaMundo(n) {
   const m = C.mundos[n - 1];
-  if (!m || !mundoLiberado(C, m)) { location.hash = '#/'; return; }
+  if (!m || !mundoLiberado(C, m)) { if (m) aindaFechada(); location.replace('#/'); return; }
   const pronto = feitasNoMundo(m) === m.missoes.length;
   limpar(raiz).append(h('div', { class: 'pagina larga' }, h('a', { class: 'voltar', href: '#/' }, '‹ ', t('voltarEstante')),
     h('div', { class: 'mundo-topo' }, h('figure', { class: 'mundo-fig', 'aria-hidden': 'true' }, figura(m.numero, pronto ? 'pronto' : 'aberto'), bicho(C.missoes[m.missoes[m.missoes.length - 1]].quem)),
